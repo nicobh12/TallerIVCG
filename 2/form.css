@@ -1,0 +1,242 @@
+:root {
+	--bg-color: #102a43;
+	--card-color: #ffffff;
+	--text-color: #1f2a37;
+	--accent-color: #0e7490;
+	--soft-line: #c7d8ea;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	font-family: 'Trebuchet MS', Helvetica, sans-serif;
+	color: var(--text-color);
+	background: var(--bg-color);
+}
+
+main {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 28px 14px;
+}
+
+.form-card {
+	width: 100%;
+	max-width: 900px;
+	background: var(--card-color);
+	border-radius: 20px;
+	border: 1px solid rgba(13, 71, 108, 0.15);
+	box-shadow: 0 18px 40px rgba(11, 39, 58, 0.28);
+	overflow: hidden;
+}
+
+.card-header {
+	padding: 22px 24px;
+	background: linear-gradient(120deg, #0f4c75 0%, #1481a8 100%);
+	color: #fff;
+}
+
+.card-header h1 {
+	margin: 0;
+	font-size: 1.4rem;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.card-header p {
+	margin: 10px 0 0;
+	color: #e6f7ff;
+}
+
+.medical-form {
+	padding: 18px 24px 26px;
+	display: grid;
+	gap: 18px;
+}
+
+fieldset {
+	border: 1px solid var(--soft-line);
+	border-radius: 14px;
+	padding: 16px;
+	display: grid;
+	gap: 8px;
+	background: linear-gradient(180deg, #ffffff 0%, #f9fcff 100%);
+}
+
+legend {
+	padding: 0 8px;
+	font-weight: 700;
+	color: #0c4a6e;
+}
+
+label,
+.small-label {
+	font-size: 0.92rem;
+	color: var(--text-color);
+}
+
+.small-label {
+	margin: 6px 0 0;
+	color: #60758a;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+input[type="file"],
+select {
+	width: 100%;
+	border: 1px solid var(--soft-line);
+	border-radius: 10px;
+	padding: 11px 12px;
+	outline: none;
+	background: #f7fbff;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+input:focus,
+select:focus {
+	border-color: var(--accent-color);
+	box-shadow: 0 0 0 3px rgba(14, 116, 144, 0.16);
+	transform: translateY(-1px);
+}
+
+.activity-scale {
+	display: grid;
+	grid-template-columns: auto 1fr auto;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 12px;
+	border: 1px solid var(--soft-line);
+	border-radius: 10px;
+	background: #f7fbff;
+}
+
+.activity-scale span {
+	font-size: 0.85rem;
+	color: #60758a;
+	white-space: nowrap;
+}
+
+input[type="range"] {
+	width: 100%;
+	accent-color: var(--accent-color);
+	cursor: pointer;
+}
+
+.input-with-icon {
+	position: relative;
+}
+
+.input-with-icon i {
+	position: absolute;
+	left: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #60758a;
+}
+
+.input-with-icon input {
+	padding-left: 36px;
+}
+
+.choice-row,
+.choice-grid {
+	display: grid;
+	gap: 10px;
+}
+
+.choice-row {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.choice-grid {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.choice-row label,
+.choice-grid label,
+.consent-row label {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 10px;
+	border-radius: 10px;
+	background: #f2f8ff;
+	border: 1px solid #dbe7f3;
+	transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.choice-row label:hover,
+.choice-grid label:hover,
+.consent-row label:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 7px 14px rgba(25, 95, 126, 0.15);
+}
+
+.consent-row {
+	margin-top: 4px;
+}
+
+.actions {
+	display: flex;
+	gap: 12px;
+	justify-content: flex-end;
+	flex-wrap: wrap;
+}
+
+.btn {
+	border: none;
+	border-radius: 12px;
+	padding: 11px 17px;
+	font-size: 0.95rem;
+	font-weight: 600;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.btn:hover {
+	transform: translateY(-2px) scale(1.01);
+	box-shadow: 0 10px 18px rgba(20, 65, 94, 0.28);
+}
+
+.primary {
+	color: #fff;
+	background: linear-gradient(120deg, #0e7490 0%, #0c4a6e 100%);
+}
+
+.secondary {
+	color: #16324a;
+	background: linear-gradient(120deg, #dbeafe 0%, #c6e7ff 100%);
+}
+
+@media (max-width: 760px) {
+	.medical-form {
+		padding: 14px;
+	}
+
+	.choice-row,
+	.choice-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.actions {
+		justify-content: stretch;
+	}
+
+	.btn {
+		width: 100%;
+		justify-content: center;
+	}
+}

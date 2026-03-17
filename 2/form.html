@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Formulario de Cuestionario Médico</title>
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+	<link rel="stylesheet" href="form.css">
+</head>
+<body>
+	<main>
+		<section class="form-card">
+			<header class="card-header">
+				<h1><i class="fas fa-notes-medical"></i> Cuestionario de Ingreso Médico</h1>
+				<p>Completa todos los campos antes de enviar tu formulario de cita.</p>
+			</header>
+
+			<form class="medical-form" action="#" method="post">
+				<fieldset>
+					<legend><i class="fas fa-user"></i> Información Personal</legend>
+
+					<label for="firstName">Nombre</label>
+					<div class="input-with-icon">
+						<i class="fas fa-user-circle"></i>
+						<input id="firstName" name="firstName" type="text" placeholder="Juan" required>
+					</div>
+
+					<label for="lastName">Apellido</label>
+					<div class="input-with-icon">
+						<i class="fas fa-user-circle"></i>
+						<input id="lastName" name="lastName" type="text" placeholder="Perez" required>
+					</div>
+
+					<label for="idType">Tipo de Identificación</label>
+					<select id="idType" name="idType" required>
+						<option value="" disabled selected>Tipo de identificación</option>
+						<option value="registro-civil">Registro civil</option>
+						<option value="tarjeta-identidad">Tarjeta de identidad</option>
+						<option value="cedula">Cédula</option>
+					</select>
+
+					<label for="idNumber">Número de Identificación</label>
+					<div class="input-with-icon">
+						<i class="fas fa-id-card"></i>
+						<input id="idNumber" name="idNumber" type="text" placeholder="A1234567" required>
+					</div>
+
+					<label for="email">Correo Electrónico</label>
+					<div class="input-with-icon">
+						<i class="fas fa-envelope"></i>
+						<input id="email" name="email" type="email" placeholder="nombre@correo.com" required>
+					</div>
+
+					<label for="phone">Número de Teléfono</label>
+					<div class="input-with-icon">
+						<i class="fas fa-phone"></i>
+						<input id="phone" name="phone" type="tel" placeholder="+52 55 1234 5678" required>
+					</div>
+
+					<label for="dob">Fecha de Nacimiento</label>
+					<div class="input-with-icon">
+						<i class="fas fa-calendar-alt"></i>
+						<input id="dob" name="dob" type="date" required>
+					</div>
+
+					<label>Género</label>
+					<div class="choice-row">
+						<label><input type="radio" name="gender" value="femenino" required> Femenino</label>
+						<label><input type="radio" name="gender" value="masculino"> Masculino</label>
+						<label><input type="radio" name="gender" value="otro"> Otro</label>
+					</div>
+
+					<label for="physicalActivity">Nivel de Actividad Física (1-5)</label>
+					<div class="activity-scale">
+						<span>Poca</span>
+						<input id="physicalActivity" name="physicalActivity" type="range" min="1" max="5" step="1" value="3">
+						<span>Muy frecuente</span>
+					</div>
+				</fieldset>
+
+				<fieldset>
+					<legend><i class="fas fa-heartbeat"></i> Signos Vitales y Datos de Salud</legend>
+
+					<label for="height">Estatura (cm)</label>
+					<input id="height" name="height" type="number" min="40" max="250" placeholder="170" required>
+
+					<label for="weight">Peso (kg)</label>
+					<input id="weight" name="weight" type="number" min="2" max="300" placeholder="65" required>
+
+					<label for="bloodPressure">Presión Arterial</label>
+					<input id="bloodPressure" name="bloodPressure" type="text" placeholder="120/80" required>
+
+					<label for="heartRate">Frecuencia Cardíaca (lpm)</label>
+					<input id="heartRate" name="heartRate" type="number" min="30" max="220" placeholder="72">
+
+					<label for="temperature">Temperatura Corporal (C)</label>
+					<input id="temperature" name="temperature" type="number" step="0.1" min="34" max="43" placeholder="36.7">
+
+					<label for="bloodType">Tipo de Sangre</label>
+					<input id="bloodType" name="bloodType" type="text" placeholder="O+ / A- / B+ / AB+">
+				</fieldset>
+
+				<fieldset>
+					<legend><i class="fas fa-file-medical"></i> Historial Médico</legend>
+
+					<label for="historyFile">Sube tu Historial Médico (PDF/JPG)</label>
+					<input id="historyFile" name="historyFile" type="file" accept=".pdf,.jpg,.jpeg,.png">
+
+					<label for="insuranceFile">Sube tu Certificado de EPS</label>
+					<input id="insuranceFile" name="insuranceFile" type="file" accept=".pdf,.jpg,.jpeg,.png">
+
+					<p class="small-label">Síntomas Actuales (marca todos los que apliquen)</p>
+					<div class="choice-grid">
+						<label><input type="checkbox" name="symptoms" value="fiebre"> Fiebre</label>
+						<label><input type="checkbox" name="symptoms" value="tos"> Tos</label>
+						<label><input type="checkbox" name="symptoms" value="dolorCabeza"> Dolor de cabeza</label>
+						<label><input type="checkbox" name="symptoms" value="nausea"> Náusea</label>
+						<label><input type="checkbox" name="symptoms" value="mareo"> Mareo</label>
+						<label><input type="checkbox" name="symptoms" value="dolorPecho"> Dolor de pecho</label>
+					</div>
+
+					<p class="small-label">Estilo de Vida</p>
+					<div class="choice-grid">
+						<label><input type="checkbox" name="habits" value="fumador"> Fumador</label>
+						<label><input type="checkbox" name="habits" value="alcohol"> Consume alcohol</label>
+					</div>
+				</fieldset>
+
+				<fieldset>
+					<legend><i class="fas fa-ambulance"></i> Contacto de Emergencia</legend>
+
+					<label for="emgName">Nombre del Contacto de Emergencia</label>
+					<input id="emgName" name="emgName" type="text" placeholder="Nombre completo" required>
+
+					<label for="emgRelation">Parentesco</label>
+					<select id="emgRelation" name="emgRelation" required>
+						<option value="" disabled selected>Selecciona una opción</option>
+						<option value="madre">Madre</option>
+						<option value="padre">Padre</option>
+						<option value="hermano">Hermano/a</option>
+						<option value="pareja">Pareja</option>
+						<option value="hijo">Hijo/a</option>
+						<option value="amigo">Amigo/a</option>
+						<option value="otro">Otro</option>
+					</select>
+
+					<label for="emgPhone">Teléfono de Emergencia</label>
+					<input id="emgPhone" name="emgPhone" type="tel" placeholder="+52 55 0000 9999" required>
+				</fieldset>
+
+				<div class="consent-row">
+					<label>
+						<input type="checkbox" name="consent" required>
+						Confirmo que esta información es correcta y autorizo su uso médico.
+					</label>
+				</div>
+
+				<div class="actions">
+					<button type="submit" class="btn primary"><i class="fas fa-paper-plane"></i> Enviar Formulario</button>
+					<button type="reset" class="btn secondary"><i class="fas fa-undo-alt"></i> Limpiar</button>
+				</div>
+			</form>
+		</section>
+	</main>
+</body>
+</html>

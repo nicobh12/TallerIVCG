@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Metadato: codificacion UTF-8 para soportar acentos, simbolos y caracteres especiales. -->
+        <meta charset="UTF-8">
+
+        <!--
+            Fuerza a Internet Explorer a renderizar con su motor mas moderno (Edge mode)
+            y evita modos de compatibilidad antiguos que pueden romper estilos y layout.
+        -->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <!--
+            Configuracion responsive:
+            width=device-width hace que el ancho logico sea el del dispositivo.
+            initial-scale=1.0 evita zoom inicial y mantiene tamano consistente en moviles.
+        -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--
+            Carga Font Awesome desde CDN para usar iconos de redes y correo con clases CSS.
+            integrity agrega verificacion SRI para garantizar que el archivo no fue alterado.
+            crossorigin permite validar correctamente el recurso cuando viene de otro dominio.
+        -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+        <title>Login</title>
+    </head>
+    <body>
+        <!-- Contenedor general que centra todo el modulo de autenticacion en pantalla. -->
+        <div class="container">
+            <!-- Caja principal dividida en dos columnas: registro (izquierda) y login (derecha). -->
+            <div class="login-container">
+                <div class="register">
+                    <h3>Registro</h3>
+                    <!--
+                        Formulario de registro.
+                        action="" envia los datos a la misma URL actual al hacer submit,
+                        util en maquetas cuando aun no hay backend conectado.
+                    -->
+                    <form action="">
+                        <input type="text" placeholder="Nombre" class="nombre">
+                        <input type="text" placeholder="Correo" class="correo">
+                        <input type="password" placeholder="Contraseña" class="pass">
+                        <input type="password" placeholder="Confirmar Contraseña" class="compass">
+                        <input type="submit" class="submit" value="Registrarse">
+                    </form>
+                </div>
+                <div class="login">
+                    <h3>Iniciar sesión</h3>
+                    <!-- Contenedor de botones para login social y por correo, cada uno con su clase para estilos. -->
+                    <div class="login-items">
+                        <button class="fb">
+                            <i class="fab fa-facebook-f"></i>Acceder con facebook
+                        </button>
+                        <button class="tw">
+                            <i class="fab fa-twitter"></i>Acceder con twitter
+                        </button>
+                        <button class="correo">
+                            <i class="fas fa-envelope"></i>Acceder con correo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

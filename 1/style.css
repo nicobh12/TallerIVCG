@@ -1,0 +1,147 @@
+/*
+   Fondo principal de la pagina.
+   El degradado vertical oscurece la parte superior y aclara hacia abajo
+   para dirigir la atencion visual al modulo centrado.
+*/
+body{
+    background: linear-gradient(rgb(16, 16, 16), white);
+}
+
+/*
+   Contenedor global a pantalla completa.
+   width: 100% ocupa todo el ancho.
+   height: 100vh toma toda la altura visible del viewport.
+   Flexbox centra el contenido en ambos ejes.
+*/
+.container{
+    width: 100%;
+    height: 100vh;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*
+   Tarjeta principal del componente de autenticacion.
+   display: flex divide la tarjeta en dos columnas.
+   box-shadow agrega profundidad para separarla del fondo.
+*/
+.login-container{
+    display: flex;
+    width: 650px;
+    height: auto;
+    background: #fff;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, .2);
+}
+
+/* Ambas columnas (.register y .login) comparten el espacio al 50%. */
+.register, .login{
+    flex: 1;
+}
+
+/*
+   Columna de registro.
+   padding crea aire interno.
+   position: relative deja listo el contexto para posibles elementos absolutos.
+*/
+.register{
+    padding: 40px;
+    position: relative;
+}
+
+/* Titulo de la seccion registro. */
+.register h3{
+    color: #797979;
+    margin-bottom: 30px;
+}
+
+/*
+   Campos del formulario de registro.
+   Se eliminan tres bordes para mantener una linea inferior minimalista.
+*/
+.register input{
+    width: 100%;
+    padding: 5px;
+    font-size: 16px;
+    margin-bottom: 25px;
+    border-top-style: none;
+    border-left-style: none;
+    border-right-style: none;
+    border-bottom: 1px solid #a8a8a8;
+    color: #333;
+}
+
+/*
+   Boton de envio del registro.
+   width: auto evita estirarlo al 100%.
+   El contraste oscuro/claro refuerza su jerarquia de accion principal.
+*/
+.register .submit{
+    width: auto;
+    padding: 10px;
+    background: #120c06;
+    color: #fff;
+    font-size: 12px;
+    box-shadow: 0 0 3px rgba(0, 0, 0, .2);
+    cursor: pointer;
+}
+
+/*
+   Columna de inicio de sesion.
+   El degradado diagonal la distingue visualmente del panel de registro.
+*/
+.login{
+    background-image: linear-gradient(to bottom right, #101015, #dce4fd);
+    padding: 40px;
+}
+
+/* Titulo del panel de login en color claro para legibilidad. */
+.login h3{
+    color: #fff;
+    margin-bottom: 45px;
+}
+
+/*
+   Iconos de Font Awesome dentro de los botones de acceso.
+   Se fijan con posicion absoluta para que queden alineados en la misma coordenada.
+*/
+.login button i{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+}
+
+/*
+   Botones de proveedores de acceso.
+   position: relative sirve de referencia al icono absoluto interno.
+*/
+.login button{
+    width: 100%;
+    margin: 15px 0;
+    padding: 10px;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, .2);
+    cursor: pointer;
+    position: relative;
+}
+
+/* Variante de color para el boton de Facebook. */
+.login .fb{
+    background: #3b5999;
+    border-style: none;
+    color: #fff;
+}
+
+/* Variante de color para el boton de Twitter. */
+.login .tw{
+    background: #55acef;
+    border-style: none;
+    color: #fff;
+}
+
+/* Variante de color para el boton de acceso por correo. */
+.login .correo{
+    background: #33d4ce;
+    border-style: none;
+    color: #fff;
+}
